@@ -198,7 +198,7 @@ $config = [
      * Example:
      *   'trusted.url.domains' => ['sp.example.com', 'app.example.com'],
      */
-    'trusted.url.domains' => [idp.pennkey.upenn.edu],
+    'trusted.url.domains' => ['idp.pennkey.upenn.edu'],
 
     /*
      * Enable regular expression matching of trusted.url.domains.
